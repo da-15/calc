@@ -82,8 +82,8 @@ body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none;background:va
 .keys-wrap.hidden{grid-template-rows:0fr;opacity:0}
 .keys-wrap.hidden>.keys{padding-block:0}
 body.keys-hidden .expr,body.keys-hidden .label{touch-action:none}
-.keys{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;min-height:0;overflow:hidden;padding:2px}
-.keys button{appearance:none;border:1px solid var(--line);background:var(--key);color:var(--fg);border-radius:16px;
+.keys{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;min-height:0;overflow:hidden;padding:2px}
+.keys button{appearance:none;min-width:0;padding:0;border:1px solid var(--line);background:var(--key);color:var(--fg);border-radius:16px;
   height:clamp(42px,6.8vh,54px);font-family:var(--mono);font-size:21px;cursor:pointer;touch-action:manipulation;transition:transform .06s,filter .06s}
 .keys button:active{transform:scale(.95);filter:brightness(.92)}
 .keys .op{background:var(--key-op);font-size:23px}
